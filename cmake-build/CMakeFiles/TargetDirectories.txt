@@ -1,3 +1,0 @@
-/home/mkfnd/lab_0/asdghj/cmake-build/CMakeFiles/HelloWorld.dir
-/home/mkfnd/lab_0/asdghj/cmake-build/CMakeFiles/edit_cache.dir
-/home/mkfnd/lab_0/asdghj/cmake-build/CMakeFiles/rebuild_cache.dir
